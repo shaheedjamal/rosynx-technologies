@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b090a">
+
+  <title>ROSYNX Technologies</title>
+  <meta name="description" content="ROSYNX Technologies is an independent technology venture exploring AI, software engineering and cybersecurity.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b090a;
+      --surface: #131012;
+      --border: #292124;
+      --text: #f3edef;
+      --muted: #a49a9e;
+      --rose: #d99ba5;
+      --rose-dark: #a96c77;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .container {
+      width: min(100% - 40px, var(--max));
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(11, 9, 10, .94);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+    }
+
+    .navigation {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--rose);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--rose);
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 610px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 45px;
+      padding-top: 65px;
+      padding-bottom: 65px;
+    }
+
+    .overline {
+      font-family: "Space Mono", monospace;
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--rose);
+      margin-bottom: 23px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(42px, 6vw, 70px);
+      line-height: 1.12;
+      letter-spacing: -3px;
+      font-weight: 600;
+    }
+
+    h1 span {
+      color: var(--rose);
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 470px;
+      margin: 24px 0 32px;
+      font-size: 16px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button {
+      padding: 12px 23px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid var(--rose);
+      background: var(--rose);
+      color: #170e10;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--rose);
+    }
+
+    .button.secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .button.secondary:hover {
+      border-color: var(--rose);
+      color: var(--rose);
+    }
+
+    /* Architecture visual */
+
+    .visual {
+      min-height: 380px;
+      display: grid;
+      place-items: center;
+      perspective: 1000px;
+      overflow: hidden;
+    }
+
+    .architecture {
+      width: 210px;
+      height: 210px;
+      position: relative;
+      transform-style: preserve-3d;
+      transform: rotateX(55deg) rotateZ(-38deg);
+      animation: float 7s ease-in-out infinite;
+    }
+
+    .layer {
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(217,155,165,.7);
+      border-radius: 12px;
+      background: linear-gradient(145deg, #251b1f, #120e10);
+      box-shadow:
+        0 12px 25px rgba(0,0,0,.35),
+        inset 0 0 20px rgba(217,155,165,.06);
+      display: flex;
+      align-items: flex-end;
+      padding: 18px;
+    }
+
+    .layer:nth-child(1) {
+      transform: translateZ(0);
+    }
+
+    .layer:nth-child(2) {
+      transform: translateZ(65px);
+    }
+
+    .layer:nth-child(3) {
+      transform: translateZ(130px);
+    }
+
+    .layer span {
+      color: var(--rose);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: rotateX(55deg) rotateZ(-38deg) translateY(0);
+      }
+      50% {
+        transform: rotateX(55deg) rotateZ(-30deg) translateY(-12px);
+      }
+    }
+
+    /* General sections */
+
+    section {
+      padding: 90px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-number {
+      font-family: "Space Mono", monospace;
+      font-size: 11px;
+      color: var(--rose);
+      letter-spacing: 2px;
+      margin-bottom: 13px;
+    }
+
+    h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      font-weight: 600;
+      letter-spacing: -1.5px;
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .section-description {
+      max-width: 570px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: start;
+    }
+
+    .about-points {
+      display: grid;
+      gap: 0;
+    }
+
+    .about-item {
+      padding: 19px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-item h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .about-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Divisions */
+
+    .division-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+      margin-top: 38px;
+    }
+
+    .division {
+      min-height: 235px;
+      padding: 26px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 5px;
+      transition: border-color .25s, transform .25s;
+    }
+
+    .division:hover {
+      border-color: var(--rose-dark);
+      transform: translateY(-5px);
+    }
+
+    .division-number {
+      font-family: "Space Mono", monospace;
+      font-size: 11px;
+      color: var(--rose);
+      display: block;
+      margin-bottom: 37px;
+    }
+
+    .division h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .division p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Approach */
+
+    .approach {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 30px;
+      margin-top: 35px;
+    }
+
+    .approach-item {
+      border-left: 2px solid var(--rose-dark);
+      padding: 4px 0 4px 20px;
+    }
+
+    .approach-item h3 {
+      font-size: 15px;
+      margin-bottom: 7px;
+    }
+
+    .approach-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Contact */
+
+    .contact {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 45px;
+      border-radius: 5px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      max-width: 500px;
+      margin: 12px 0 25px;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-content strong {
+      color: var(--rose);
+      letter-spacing: 2px;
+    }
+
+    /* Responsive */
+
+    @media(max-width: 760px) {
+      .container {
+        width: min(100% - 34px, var(--max));
+      }
+
+      .navigation {
+        min-height: 66px;
+      }
+
+      .brand {
+        font-size: 17px;
+      }
+
+      .nav-links {
+        gap: 13px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 30px;
+        gap: 10px;
+      }
+
+      .visual {
+        min-height: 310px;
+        grid-row: 1;
+      }
+
+      .architecture {
+        width: 165px;
+        height: 165px;
+      }
+
+      .layer:nth-child(2) {
+        transform: translateZ(52px);
+      }
+
+      .layer:nth-child(3) {
+        transform: translateZ(104px);
+      }
+
+      h1 {
+        font-size: 48px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .division-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .division {
+        min-height: 190px;
+      }
+
+      .division-number {
+        margin-bottom: 22px;
+      }
+
+      .approach {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .contact {
+        padding: 28px 22px;
+      }
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navigation">
+    <a href="#home" class="brand">ROSYNX</a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#divisions">Divisions</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Home -->
+
+  <div class="container hero" id="home">
+
+    <div>
+      <div class="overline">Independent technology venture</div>
+
+      <h1>
+        Ideas into<br>
+        <span>technology.</span>
+      </h1>
+
+      <p class="hero-description">
+        ROSYNX Technologies is an independent venture exploring
+        artificial intelligence, software development and
+        cybersecurity. We are here to learn, experiment and
+        build useful digital products.
+      </p>
+
+      <div class="buttons">
+        <a href="#divisions" class="button">Explore our work</a>
+        <a href="#contact" class="button secondary">Connect</a>
+      </div>
+    </div>
+
+    <div class="visual" aria-hidden="true">
+      <div class="architecture">
+        <div class="layer"><span>Security</span></div>
+        <div class="layer"><span>Software</span></div>
+        <div class="layer"><span>Artificial Intelligence</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- About -->
+
+  <section id="about">
+    <div class="container about-grid">
+
+      <div>
+        <div class="section-number">01 / ABOUT</div>
+
+        <h2>Technology should solve real problems.</h2>
+
+        <p class="section-description">
+          We are building ROSYNX around a simple idea:
+          technology is most valuable when it makes something
+          easier, safer or more accessible.
+
+          Our interests span software, artificial intelligence
+          and digital security. Each area gives us another way
+          to approach real-world challenges.
+        </p>
+      </div>
+
+      <div class="about-points">
+
+        <div class="about-item">
+          <h3>Practical thinking</h3>
+          <p>Start with a problem, understand it and build around it.</p>
+        </div>
+
+        <div class="about-item">
+          <h3>Continuous learning</h3>
+          <p>Explore new technologies through research and experimentation.</p>
+        </div>
+
+        <div class="about-item">
+          <h3>Responsible development</h3>
+          <p>Consider privacy, security and usability from the beginning.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Divisions -->
+
+  <section id="divisions">
+    <div class="container">
+
+      <div class="section-number">02 / WHAT WE EXPLORE</div>
+
+      <h2>Our areas of work.</h2>
+
+      <p class="section-description">
+        Three connected fields, each with its own challenges
+        and opportunities.
+      </p>
+
+      <div class="division-grid">
+
+        <article class="division">
+          <span class="division-number">01 — AI</span>
+          <h3>ROSYNX AI</h3>
+          <p>
+            AI-powered applications, intelligent assistants,
+            machine learning and automation tools.
+          </p>
+        </article>
+
+        <article class="division">
+          <span class="division-number">02 — SOFTWARE</span>
+          <h3>ROSYNX Software</h3>
+          <p>
+            Websites, mobile applications, web platforms
+            and software products designed for everyday use.
+          </p>
+        </article>
+
+        <article class="division">
+          <span class="division-number">03 — SECURITY</span>
+          <h3>ROSYNX Security</h3>
+          <p>
+            Cybersecurity research, secure development,
+            digital awareness and defensive security tools.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+
+  <section id="approach">
+    <div class="container">
+
+      <div class="section-number">03 / OUR APPROACH</div>
+
+      <h2>Build with purpose.</h2>
+
+      <p class="section-description">
+        Good technology begins with good decisions.
+        This is how we approach our work.
+      </p>
+
+      <div class="approach">
+
+        <div class="approach-item">
+          <h3>Understand</h3>
+          <p>Study the problem before choosing a technology.</p>
+        </div>
+
+        <div class="approach-item">
+          <h3>Experiment</h3>
+          <p>Test ideas, explore possibilities and learn from results.</p>
+        </div>
+
+        <div class="approach-item">
+          <h3>Develop</h3>
+          <p>Turn useful ideas into working digital products.</p>
+        </div>
+
+        <div class="approach-item">
+          <h3>Improve</h3>
+          <p>Refine products through testing, feedback and iteration.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+    <div class="container">
+
+      <div class="contact">
+        <div class="section-number">04 / GET IN TOUCH</div>
+
+        <h2>Let's connect.</h2>
+
+        <p>
+          Interested in technology, development or collaboration?
+          Follow our journey and explore what we are working on.
+        </p>
+
+        <a
+          class="button"
+          href="https://github.com/shaheedjamal/rosynx-technologies"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Explore our GitHub
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <strong>ROSYNX TECHNOLOGIES</strong>
+    <span>Think. Build. Transform.</span>
+    <span>© 2026 ROSYNX Technologies</span>
+  </div>
+</footer>
+
+</body>
+</html>
