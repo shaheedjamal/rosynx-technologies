@@ -1,12 +1,22 @@
-"ROSYNX Technologies" (./rosynx-logo.png)
+<p align="center">
+  <img src="./rosynx-logo.png" width="220" alt="ROSYNX Technologies">
+</p>
 
-<h1 align="center">ROSYNX Technologies</h1><h3 align="center">One Platform. Endless Possibilities.</h3><p align="center">
-  <strong>Think. Build. Transform.</strong>
-</p><p align="center">
+<h1 align="center">ROSYNX Technologies</h1>
+
+<h3 align="center">One Platform. Endless Possibilities.</h3>
+
+<p align="center">
+  Think. Build. Transform.
+</p>
+
+<p align="center">
   Building intelligent, secure, and innovative digital solutions.
-</p>---
+</p>
 
-About ROSYNX
+---
+
+## About ROSYNX
 
 ROSYNX Technologies is an emerging technology initiative focused on Artificial Intelligence, Cybersecurity, Software Engineering, and next-generation digital innovation.
 
@@ -14,23 +24,24 @@ We explore emerging technologies and build intelligent, secure, and scalable dig
 
 Our goal is to make technology smarter, safer, and more accessible.
 
-Our Mission
+## Our Mission
 
 To develop innovative AI-powered technologies and secure digital solutions that empower individuals, businesses, and communities.
 
-Our Vision
+## Our Vision
 
 To become a globally recognized technology company delivering meaningful digital solutions for a smarter and more secure future.
 
-Our Divisions
+## Our Divisions
 
-Division| Focus
-ROSYNX AI| Artificial Intelligence and Automation
-ROSYNX Cyber| Cybersecurity and Digital Protection
-ROSYNX Software| Web Applications, Software and SaaS
-ROSYNX Labs| Research, Experimentation and Innovation
+| Division | Focus |
+|---|---|
+| ROSYNX AI | Artificial Intelligence and Automation |
+| ROSYNX Cyber | Cybersecurity and Digital Protection |
+| ROSYNX Software | Web Applications, Software and SaaS |
+| ROSYNX Labs | Research, Experimentation and Innovation |
 
-Technology Focus
+## Technology Focus
 
 - Artificial Intelligence
 - Machine Learning
@@ -41,9 +52,7 @@ Technology Focus
 - Intelligent Automation
 - SaaS Development
 
-What We're Building
-
-We are exploring and developing:
+## What We're Building
 
 - AI-powered applications
 - Intelligent automation platforms
@@ -52,27 +61,27 @@ We are exploring and developing:
 - Scalable software products
 - Next-generation digital platforms
 
-Our Philosophy
+## Our Philosophy
 
-«Think. Build. Transform.»
+> Think. Build. Transform.
 
 We believe every great innovation begins with an idea. Through creativity, engineering, research, and continuous learning, we turn ideas into technology.
 
-Our Approach
+## Our Approach
 
-01 — Think
+**01 — Think**
 
 Explore ideas, research emerging technologies, and identify real-world problems.
 
-02 — Build
+**02 — Build**
 
 Develop intelligent, innovative, and scalable solutions.
 
-03 — Transform
+**03 — Transform**
 
 Create meaningful impact through technology.
 
-Connect With Us
+## Connect With Us
 
 - GitHub: https://github.com/shaheedjamal
 - Website: https://shaheedjamal.github.io/rosynx-technologies/
