@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./rosynx-logo%20(1)%20(1).png" width="220" alt="ROSYNX Technologies">
+  <img src="./rosynx-logo%20(1).png" width="240" alt="ROSYNX Technologies">
 </p>
 
 <h1 align="center">ROSYNX Technologies</h1>
@@ -33,6 +33,8 @@ To develop innovative AI-powered technologies and secure digital solutions that 
 
 To become a globally recognized technology company delivering meaningful digital solutions for a smarter and more secure future.
 
+---
+
 ## Our Divisions
 
 | Division | Focus |
@@ -41,6 +43,8 @@ To become a globally recognized technology company delivering meaningful digital
 | ROSYNX Cyber | Cybersecurity and Digital Protection |
 | ROSYNX Software | Web Applications, Software and SaaS |
 | ROSYNX Labs | Research, Experimentation and Innovation |
+
+---
 
 ## Technology Focus
 
@@ -64,6 +68,8 @@ We are exploring and developing:
 - Scalable software products
 - Next-generation digital platforms
 
+---
+
 ## Our Philosophy
 
 > Think. Build. Transform.
@@ -84,6 +90,8 @@ Develop intelligent, innovative, and scalable solutions.
 
 Create meaningful impact through technology.
 
+---
+
 ## Our Commitment
 
 - Innovation through continuous learning.
@@ -93,8 +101,8 @@ Create meaningful impact through technology.
 
 ## Connect With Us
 
-- **GitHub:** https://github.com/shaheedjamal
-- **Website:** https://shaheedjamal.github.io/rosynx-technologies/
+- **GitHub:** [@shaheedjamal](https://github.com/shaheedjamal)
+- **Website:** [ROSYNX Technologies](https://shaheedjamal.github.io/rosynx-technologies/)
 
 ---
 
