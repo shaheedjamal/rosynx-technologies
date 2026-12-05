@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="./rosynx-logo (1) (1).png" width="220" alt="ROSYNX Technologies">
+  <img src="./rosynx-logo%20(1)%20(1).png" width="220" alt="ROSYNX Technologies">
 </p>
 
 <h1 align="center">ROSYNX Technologies</h1>
@@ -7,7 +8,7 @@
 <h3 align="center">One Platform. Endless Possibilities.</h3>
 
 <p align="center">
-  Think. Build. Transform.
+  <strong>Think. Build. Transform.</strong>
 </p>
 
 <p align="center">
@@ -18,7 +19,7 @@
 
 ## About ROSYNX
 
-ROSYNX Technologies is an emerging technology initiative focused on Artificial Intelligence, Cybersecurity, Software Engineering, and next-generation digital innovation.
+**ROSYNX Technologies** is an emerging technology initiative focused on Artificial Intelligence, Cybersecurity, Software Engineering, and next-generation digital innovation.
 
 We explore emerging technologies and build intelligent, secure, and scalable digital solutions to address real-world challenges.
 
@@ -54,6 +55,8 @@ To become a globally recognized technology company delivering meaningful digital
 
 ## What We're Building
 
+We are exploring and developing:
+
 - AI-powered applications
 - Intelligent automation platforms
 - Cybersecurity tools and solutions
@@ -69,22 +72,29 @@ We believe every great innovation begins with an idea. Through creativity, engin
 
 ## Our Approach
 
-**01 — Think**
+**01 — THINK**
 
 Explore ideas, research emerging technologies, and identify real-world problems.
 
-**02 — Build**
+**02 — BUILD**
 
 Develop intelligent, innovative, and scalable solutions.
 
-**03 — Transform**
+**03 — TRANSFORM**
 
 Create meaningful impact through technology.
 
+## Our Commitment
+
+- Innovation through continuous learning.
+- Security through responsible engineering.
+- Quality through thoughtful development.
+- Accessibility through better technology.
+
 ## Connect With Us
 
-- GitHub: https://github.com/shaheedjamal
-- Website: https://shaheedjamal.github.io/rosynx-technologies/
+- **GitHub:** https://github.com/shaheedjamal
+- **Website:** https://shaheedjamal.github.io/rosynx-technologies/
 
 ---
 
