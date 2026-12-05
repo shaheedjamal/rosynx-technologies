@@ -1,7 +1,7 @@
-"ROSYNX Technologies" (rosynx-logo.png)
+"ROSYNX Technologies" (./rosynx-logo.png)
 
 <h1 align="center">ROSYNX Technologies</h1><h3 align="center">One Platform. Endless Possibilities.</h3><p align="center">
-  Think. Build. Transform.
+  <strong>Think. Build. Transform.</strong>
 </p><p align="center">
   Building intelligent, secure, and innovative digital solutions.
 </p>---
@@ -60,9 +60,17 @@ We believe every great innovation begins with an idea. Through creativity, engin
 
 Our Approach
 
-1. Think — Explore ideas and identify real-world problems.
-2. Build — Develop intelligent and innovative solutions.
-3. Transform — Create meaningful impact through technology.
+01 — Think
+
+Explore ideas, research emerging technologies, and identify real-world problems.
+
+02 — Build
+
+Develop intelligent, innovative, and scalable solutions.
+
+03 — Transform
+
+Create meaningful impact through technology.
 
 Connect With Us
 
