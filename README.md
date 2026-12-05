@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./rosynx-logo.png" width="220" alt="ROSYNX Technologies">
+  <img src="./rosynx-logo (1) (1).png" width="220" alt="ROSYNX Technologies">
 </p>
 
 <h1 align="center">ROSYNX Technologies</h1>
